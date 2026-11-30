@@ -1,0 +1,468 @@
+/* =========================
+   EDUCATION SECTION
+========================= */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.education-section {
+    position: relative;
+    padding: 120px 10%;
+    background: #0B1120;
+
+    overflow: hidden;
+    isolation: isolate;
+}
+
+
+/* BACKGROUND GLOW */
+
+.education-section::before {
+    content: "";
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    top: 100px;
+    left: -150px;
+
+    background: #00E5FF;
+    opacity: 0.06;
+
+    filter: blur(120px);
+    border-radius: 50%;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+.education-section::after {
+    content: "";
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    bottom: 100px;
+    right: -150px;
+
+    background: #A855F7;
+    opacity: 0.07;
+
+    filter: blur(120px);
+    border-radius: 50%;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* SECTION HEADER */
+
+.education-header {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 90px;
+}
+
+
+
+.education-header h2 {
+    color: #FFFFFF;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.education-header h2 span {
+    background: linear-gradient(90deg,
+            #00E5FF,
+            #A855F7);
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.education-header p {
+    color: #94A3B8;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* TIMELINE */
+
+.education-timeline {
+    position: relative;
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* TIMELINE LINE */
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+
+    left: 25px;
+    top: 0;
+    bottom: 0;
+
+    width: 2px;
+
+    background: linear-gradient(to bottom,
+            #00E5FF,
+            #A855F7,
+            #38BDF8,
+            #F59E0B,
+            #34D399);
+
+    opacity: 0.7;
+}
+
+
+/* TIMELINE ITEM */
+
+.education-item {
+    position: relative;
+    padding-left: 75px;
+    margin-bottom: 45px;
+}
+
+
+/* TIMELINE DOT */
+
+.timeline-point {
+    position: absolute;
+
+    left: 17px;
+    top: 35px;
+
+    width: 18px;
+    height: 18px;
+
+    background: #0B1120;
+    border: 3px solid var(--edu-color);
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 18px var(--edu-glow);
+
+    z-index: 2;
+}
+
+
+/* CARD */
+
+.edu-card {
+    position: relative;
+
+    padding: 35px;
+    border-radius: 24px;
+
+    background: linear-gradient(135deg,
+            #162033,
+            #111827,
+            #151C2C);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    overflow: hidden;
+    isolation: isolate;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+
+/* CARD GLOW */
+
+.edu-card::before {
+    content: "";
+    position: absolute;
+
+    width: 200px;
+    height: 200px;
+
+    top: -100px;
+    right: -100px;
+
+    background: var(--edu-color);
+    opacity: 0.08;
+
+    filter: blur(60px);
+    border-radius: 50%;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* CARD HOVER */
+
+.edu-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--edu-color);
+
+    box-shadow:
+        10px 15px 80px var(--edu-glow);
+}
+
+
+/* TOP ROW */
+
+.edu-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 25px;
+}
+
+
+/* ICON */
+
+
+
+
+
+
+/* NUMBER */
+
+.edu-number {
+    color: #38BDF8;
+
+    font-size: 34px;
+    font-weight: 800;
+
+    opacity: 0.69;
+}
+
+
+/* CATEGORY */
+
+.edu-category {
+    display: inline-block;
+
+    color: var(--edu-color);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+
+/* TITLE */
+
+.edu-card h3 {
+    color: #FFFFFF;
+    font-size: 27px;
+
+    margin: 12px 0 18px;
+}
+
+.edu-card h4 {
+    color: #00E5FF;
+    font-weight: 400;
+}
+
+
+/* TEXT */
+
+.edu-card p {
+    color: #94A3B8;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 25px;
+}
+
+
+/* TAGS */
+
+.edu-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.edu-skills span {
+    padding: 9px 13px;
+
+    color: #CBD5E1;
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+
+    font-size: 12px;
+
+    transition: 0.3s ease;
+}
+
+.edu-skills span:hover {
+    color: white;
+    border-color: var(--edu-color);
+    transform: translateY(-3px);
+    background: #A855F7;
+}
+
+
+/* CARD FOOTER */
+
+.edu-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+    margin-top: 30px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.edu-footer span:first-child {
+    color: #A855F7;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+
+.edu-card:hover .edu-arrow {
+    transform: translate(5px, -5px);
+}
+
+
+/* INDIVIDUAL COLORS */
+
+.university-card {
+    --edu-color: #00E5FF;
+    --edu-glow: rgba(0, 229, 255, 0.12);
+}
+
+.ml-card {
+    --edu-color: #A855F7;
+    --edu-glow: rgba(168, 85, 247, 0.12);
+}
+
+.web-card {
+    --edu-color: #38BDF8;
+    --edu-glow: rgba(56, 189, 248, 0.12);
+}
+
+.video-card {
+    --edu-color: #F59E0B;
+    --edu-glow: rgba(245, 158, 11, 0.12);
+}
+
+.trading-card {
+    --edu-color: #34D399;
+    --edu-glow: rgba(52, 211, 153, 0.12);
+}
+
+
+/* BOTTOM DESIGN */
+
+.edu-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+    margin-top: 80px;
+}
+
+.edu-bottom p {
+    color: #00E5FF;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+    text-align: center;
+}
+
+.edu-bottom-line {
+    width: 60px;
+    height: 1px;
+
+    background: linear-gradient(90deg,
+            transparent,
+            #00E5FF);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .education-section {
+        padding: 85px 6%;
+    }
+
+    .education-header {
+        margin-bottom: 60px;
+    }
+
+    .education-item {
+        padding-left: 55px;
+        margin-bottom: 30px;
+    }
+
+    .education-timeline::before {
+        left: 17px;
+    }
+
+    .timeline-point {
+        left: 9px;
+    }
+
+    .edu-card {
+        padding: 25px;
+    }
+
+    .edu-card h3 {
+        font-size: 23px;
+    }
+
+    .edu-bottom {
+        gap: 12px;
+    }
+
+    .edu-bottom-line {
+        width: 30px;
+    }
+
+    .edu-bottom p {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .edu-card,
+    .edu-icon,
+    .edu-arrow,
+    .edu-skills span {
+        transition: none;
+    }
+}

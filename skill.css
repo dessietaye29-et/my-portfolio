@@ -1,0 +1,363 @@
+/* ================================
+   SKILLS SECTION
+================================ */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.skills-section {
+    padding: 110px 8%;
+    background-image:
+
+        url("back.jpg");
+
+
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    padding: 30px;
+
+    overflow: hidden;
+    transition: 0.4s ease;
+
+    color: #ffffff;
+    overflow: hidden;
+}
+
+/* SECTION HEADER */
+
+.skills-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 70px;
+}
+
+.skills-subtitle {
+    display: inline-block;
+    color: #00e5ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.skills-heading h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.skills-heading h2 span {
+    background: linear-gradient(90deg,
+            #00e5ff,
+            #a855f7);
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.skills-heading p {
+    color: #94a3b8;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* GRID */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* CARD */
+
+.skill-box {
+    position: relative;
+    padding: 35px 28px;
+    border-radius: 22px;
+    /*background: linear-gradient(145deg,
+            #111827,
+            #0f172a);
+*/
+    background: #24163A;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+
+    animation: skillReveal 0.8s ease both;
+}
+
+.skill-box:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.skill-box:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+/* CARD HOVER */
+
+.skill-box:hover {
+    transform: translateY(-12px);
+}
+
+/* INDIVIDUAL CARD COLORS */
+
+.web:hover {
+    border-color: #00e5ff;
+    box-shadow: 0 15px 600px #a855f7;
+}
+
+.machine:hover {
+    border-color: #a855f7;
+    box-shadow: 0 15px 60px #34d399;
+}
+
+.editing:hover {
+    border-color: #fbbf24;
+    box-shadow: 0 15px 60px #fbbf24;
+}
+
+/* TOP */
+
+.skill-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.skill-icon {
+    width: 75px;
+    height: 75px;
+    display: grid;
+    place-items: center;
+
+    font-size: 35px;
+
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.04);
+
+    transition: transform 0.4s ease;
+}
+
+.skill-box:hover .skill-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.web .skill-icon {
+    border: 1px solid rgba(0, 229, 255, 0.25);
+}
+
+.machine .skill-icon {
+    border: 1px solid rgba(168, 85, 247, 0.25);
+}
+
+.editing .skill-icon {
+    border: 1px solid rgba(251, 191, 36, 0.25);
+}
+
+.skill-number {
+    color: #a855f7;
+    font-size: 24px;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+/* TITLE */
+
+.skill-box h3 {
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+.web h3 {
+    color: #00e5ff;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.machine h3 {
+    color: #a855f7;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.editing h3 {
+    color: #fbbf24;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* DESCRIPTION */
+
+.skill-description {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.9;
+    min-height: 110px;
+}
+
+/* TOOLS */
+
+.skill-box h4 {
+    font-size: 13px;
+    color: #ffffff;
+    margin: 25px 0 15px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags span {
+    padding: 9px 13px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    color: #cbd5e1;
+
+    transition: 0.3s ease;
+}
+
+.web .skill-tags span:hover {
+    border-color: #00e5ff;
+    color: #a855f7;
+    background-color: #fbbf24;
+}
+
+.machine .skill-tags span:hover {
+    border-color: #fbbf24;
+    color: #fff;
+    background: #a855f7;
+
+}
+
+.editing .skill-tags span:hover {
+    border-color: #fbbf24;
+    color: #fbbf24;
+    background: #00e5ff;
+}
+
+/* BOTTOM */
+
+.skill-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 35px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #00e5ff;
+}
+
+.skill-bottom span:last-child {
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.skill-box:hover .skill-bottom span:last-child {
+    transform: translate(5px, -5px);
+}
+
+/* TRADING CARD */
+
+.trading:hover {
+    border-color: #34d399;
+    box-shadow: 0 15px 60px #a855f7
+}
+
+.trading .skill-icon {
+    border: 1px solid rgba(52, 211, 153, 0.25);
+}
+
+.trading h3 {
+    color: #34d399;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.trading .skill-tags span:hover {
+    border-color: #34d399;
+    color: #34d399;
+    background: #00e5ff;
+}
+
+
+/* REVEAL ANIMATION */
+
+@keyframes skillReveal {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .skills-section {
+        padding: 80px 6%;
+    }
+
+    .skills-heading {
+        margin-bottom: 45px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-box {
+        padding: 28px 22px;
+    }
+
+    .skill-description {
+        min-height: auto;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-box {
+        animation: none;
+        transition: none;
+    }
+
+    .skill-box:hover,
+    .skill-box:hover .skill-icon {
+        transform: none;
+    }
+}
